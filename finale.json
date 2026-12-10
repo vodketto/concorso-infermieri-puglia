@@ -1,6 +1,6 @@
 {
   "meta": {
-    "aggiornato_il": "2026-11-20 14:33",
+    "aggiornato_il": "2026-12-10 14:29",
     "totale_candidati": 4645
   },
   "candidati": [
@@ -1415,8 +1415,148 @@
       "totale": 70.0
     },
     {
+      "codice": "M-11707",
+      "barcode": "199109384",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 70.0
+    },
+    {
+      "codice": "M-13398",
+      "barcode": "199109044",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 70.0
+    },
+    {
+      "codice": "M-13511",
+      "barcode": "199110939",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 70.0
+    },
+    {
+      "codice": "M-14459",
+      "barcode": "199107968",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 70.0
+    },
+    {
+      "codice": "M-17053",
+      "barcode": "199107165",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 70.0
+    },
+    {
+      "codice": "M-17502",
+      "barcode": "199106740",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 70.0
+    },
+    {
       "codice": "M-17510",
       "barcode": "199107697",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 70.0
+    },
+    {
+      "codice": "M-17695",
+      "barcode": "199110235",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 70.0
+    },
+    {
+      "codice": "M-17742",
+      "barcode": "199110577",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 70.0
+    },
+    {
+      "codice": "M-19650",
+      "barcode": "199109377",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 70.0
+    },
+    {
+      "codice": "M-22537",
+      "barcode": "199110959",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 70.0
+    },
+    {
+      "codice": "M-22572",
+      "barcode": "199107104",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 70.0
+    },
+    {
+      "codice": "M-22603",
+      "barcode": "199109367",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 70.0
+    },
+    {
+      "codice": "M-22920",
+      "barcode": "199107316",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 70.0
+    },
+    {
+      "codice": "M-23244",
+      "barcode": "199109901",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 30.0,
@@ -1435,8 +1575,98 @@
       "totale": 70.0
     },
     {
+      "codice": "M-27014",
+      "barcode": "199107371",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 70.0
+    },
+    {
+      "codice": "M-27816",
+      "barcode": "199107107",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 70.0
+    },
+    {
       "codice": "M-28226",
       "barcode": "199106816",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 70.0
+    },
+    {
+      "codice": "M-29178",
+      "barcode": "199107686",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 70.0
+    },
+    {
+      "codice": "M-29626",
+      "barcode": "199110991",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 70.0
+    },
+    {
+      "codice": "M-29922",
+      "barcode": "199109386",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 70.0
+    },
+    {
+      "codice": "M-30343",
+      "barcode": "199110547",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 70.0
+    },
+    {
+      "codice": "M-31005",
+      "barcode": "199107209",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 70.0
+    },
+    {
+      "codice": "M-31606",
+      "barcode": "199109482",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 70.0
+    },
+    {
+      "codice": "M-32696",
+      "barcode": "199107116",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 30.0,
@@ -3275,6 +3505,36 @@
       "totale": 69.0
     },
     {
+      "codice": "M-11865",
+      "barcode": "199106715",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 69.0
+    },
+    {
+      "codice": "M-11966",
+      "barcode": "199109434",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 69.0
+    },
+    {
+      "codice": "M-13367",
+      "barcode": "199109397",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 69.0
+    },
+    {
       "codice": "M-13458",
       "barcode": "199107548",
       "esito_scritta": "AMMESSO",
@@ -3282,6 +3542,16 @@
       "scritta": 30.0,
       "pratica": 20.0,
       "orale": 19.0,
+      "totale": 69.0
+    },
+    {
+      "codice": "M-13956",
+      "barcode": "199105800",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 20.0,
       "totale": 69.0
     },
     {
@@ -3295,6 +3565,56 @@
       "totale": 69.0
     },
     {
+      "codice": "M-14286",
+      "barcode": "199110113",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 69.0
+    },
+    {
+      "codice": "M-16506",
+      "barcode": "199107043",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 69.0
+    },
+    {
+      "codice": "M-16590",
+      "barcode": "199107422",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 69.0
+    },
+    {
+      "codice": "M-16685",
+      "barcode": "199107306",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 19.0,
+      "totale": 69.0
+    },
+    {
+      "codice": "M-17076",
+      "barcode": "199109315",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 19.0,
+      "totale": 69.0
+    },
+    {
       "codice": "M-17079",
       "barcode": "199107367",
       "esito_scritta": "AMMESSO",
@@ -3305,8 +3625,118 @@
       "totale": 69.0
     },
     {
+      "codice": "M-17448",
+      "barcode": "199110750",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 69.0
+    },
+    {
+      "codice": "M-20849",
+      "barcode": "199109295",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 69.0
+    },
+    {
+      "codice": "M-21812",
+      "barcode": "199111434",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 69.0
+    },
+    {
+      "codice": "M-21875",
+      "barcode": "199110433",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 69.0
+    },
+    {
+      "codice": "M-22001",
+      "barcode": "199110990",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 19.0,
+      "totale": 69.0
+    },
+    {
+      "codice": "M-22331",
+      "barcode": "199109279",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 69.0
+    },
+    {
       "codice": "M-22650",
       "barcode": "199109420",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 19.0,
+      "totale": 69.0
+    },
+    {
+      "codice": "M-23366",
+      "barcode": "199107331",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 19.0,
+      "totale": 69.0
+    },
+    {
+      "codice": "M-24543",
+      "barcode": "199109890",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 19.0,
+      "totale": 69.0
+    },
+    {
+      "codice": "M-25411",
+      "barcode": "199109136",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 19.0,
+      "totale": 69.0
+    },
+    {
+      "codice": "M-26359",
+      "barcode": "199110931",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 69.0
+    },
+    {
+      "codice": "M-26552",
+      "barcode": "199111148",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 30.0,
@@ -3345,6 +3775,16 @@
       "totale": 69.0
     },
     {
+      "codice": "M-27634",
+      "barcode": "199110262",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 69.0
+    },
+    {
       "codice": "M-27941",
       "barcode": "199107142",
       "esito_scritta": "AMMESSO",
@@ -3352,6 +3792,66 @@
       "scritta": 29.0,
       "pratica": 20.0,
       "orale": 20.0,
+      "totale": 69.0
+    },
+    {
+      "codice": "M-29628",
+      "barcode": "199109834",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 69.0
+    },
+    {
+      "codice": "M-29851",
+      "barcode": "199107439",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 69.0
+    },
+    {
+      "codice": "M-30030",
+      "barcode": "199107588",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 69.0
+    },
+    {
+      "codice": "M-30532",
+      "barcode": "199109371",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 19.0,
+      "totale": 69.0
+    },
+    {
+      "codice": "M-31304",
+      "barcode": "199110132",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 69.0
+    },
+    {
+      "codice": "M-32681",
+      "barcode": "199107109",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 19.0,
       "totale": 69.0
     },
     {
@@ -5805,6 +6305,36 @@
       "totale": 68.0
     },
     {
+      "codice": "M-12012",
+      "barcode": "199110107",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 18.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-13476",
+      "barcode": "199110108",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 18.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-13508",
+      "barcode": "199109423",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 68.0
+    },
+    {
       "codice": "M-13571",
       "barcode": "199109135",
       "esito_scritta": "AMMESSO",
@@ -5812,6 +6342,36 @@
       "scritta": 30.0,
       "pratica": 20.0,
       "orale": 18.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-13807",
+      "barcode": "199106555",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 19.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-13915",
+      "barcode": "199110241",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 20.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-14236",
+      "barcode": "199107335",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 20.0,
       "totale": 68.0
     },
     {
@@ -5845,6 +6405,16 @@
       "totale": 68.0
     },
     {
+      "codice": "M-20119",
+      "barcode": "199106578",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 19.0,
+      "totale": 68.0
+    },
+    {
       "codice": "M-20645",
       "barcode": "199109463",
       "esito_scritta": "AMMESSO",
@@ -5865,8 +6435,178 @@
       "totale": 68.0
     },
     {
+      "codice": "M-21350",
+      "barcode": "199109345",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 19.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-21436",
+      "barcode": "199109049",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 20.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-21538",
+      "barcode": "199110427",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-22428",
+      "barcode": "199109269",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 19.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-22545",
+      "barcode": "199106658",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 68.0
+    },
+    {
       "codice": "M-23796",
       "barcode": "199107782",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 20.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-24588",
+      "barcode": "199107408",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 18.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-24611",
+      "barcode": "199107120",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 20.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-24684",
+      "barcode": "199107293",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 20.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-24858",
+      "barcode": "199107592",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 19.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-25148",
+      "barcode": "199107417",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-25291",
+      "barcode": "199106813",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 20.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-25480",
+      "barcode": "199110946",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 18.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-25575",
+      "barcode": "199110747",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 18.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-25793",
+      "barcode": "199105799",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 20.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-25853",
+      "barcode": "199107119",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 20.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-26185",
+      "barcode": "199109392",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 18.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-26825",
+      "barcode": "199110762",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 30.0,
@@ -5881,6 +6621,16 @@
       "esito_pratica": "AMMESSO",
       "scritta": 28.0,
       "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-27663",
+      "barcode": "199110420",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
       "orale": 20.0,
       "totale": 68.0
     },
@@ -5905,12 +6655,32 @@
       "totale": 68.0
     },
     {
+      "codice": "M-29302",
+      "barcode": "199110557",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 68.0
+    },
+    {
       "codice": "M-29349",
       "barcode": "199107254",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 28.0,
       "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-30237",
+      "barcode": "199107029",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
       "orale": 20.0,
       "totale": 68.0
     },
@@ -5931,6 +6701,56 @@
       "esito_pratica": "AMMESSO",
       "scritta": 30.0,
       "pratica": 18.0,
+      "orale": 20.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-32424",
+      "barcode": "199109276",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-32636",
+      "barcode": "199107398",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 18.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-32881",
+      "barcode": "199107024",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 18.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-33160",
+      "barcode": "199109831",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 19.0,
+      "totale": 68.0
+    },
+    {
+      "codice": "M-33585",
+      "barcode": "199110133",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
       "orale": 20.0,
       "totale": 68.0
     },
@@ -8365,8 +9185,38 @@
       "totale": 67.0
     },
     {
+      "codice": "M-14116",
+      "barcode": "199107216",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 19.0,
+      "totale": 67.0
+    },
+    {
       "codice": "M-14246",
       "barcode": "199110362",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 20.0,
+      "totale": 67.0
+    },
+    {
+      "codice": "M-15237",
+      "barcode": "199107445",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 18.0,
+      "totale": 67.0
+    },
+    {
+      "codice": "M-16723",
+      "barcode": "199109476",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 29.0,
@@ -8385,6 +9235,26 @@
       "totale": 67.0
     },
     {
+      "codice": "M-17370",
+      "barcode": "199110243",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 19.0,
+      "totale": 67.0
+    },
+    {
+      "codice": "M-17631",
+      "barcode": "199107044",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 17.0,
+      "totale": 67.0
+    },
+    {
       "codice": "M-21366",
       "barcode": "199106728",
       "esito_scritta": "AMMESSO",
@@ -8392,6 +9262,26 @@
       "scritta": 28.0,
       "pratica": 20.0,
       "orale": 19.0,
+      "totale": 67.0
+    },
+    {
+      "codice": "M-21381",
+      "barcode": "199109321",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 19.0,
+      "totale": 67.0
+    },
+    {
+      "codice": "M-21414",
+      "barcode": "199107397",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 20.0,
       "totale": 67.0
     },
     {
@@ -8405,6 +9295,16 @@
       "totale": 67.0
     },
     {
+      "codice": "M-21489",
+      "barcode": "199109318",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 67.0
+    },
+    {
       "codice": "M-21778",
       "barcode": "199106615",
       "esito_scritta": "AMMESSO",
@@ -8412,6 +9312,26 @@
       "scritta": 30.0,
       "pratica": 20.0,
       "orale": 17.0,
+      "totale": 67.0
+    },
+    {
+      "codice": "M-22278",
+      "barcode": "199110983",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 18.0,
+      "totale": 67.0
+    },
+    {
+      "codice": "M-22439",
+      "barcode": "199110549",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 20.0,
       "totale": 67.0
     },
     {
@@ -8435,6 +9355,26 @@
       "totale": 67.0
     },
     {
+      "codice": "M-23741",
+      "barcode": "199110258",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 18.0,
+      "totale": 67.0
+    },
+    {
+      "codice": "M-24113",
+      "barcode": "199107012",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 67.0
+    },
+    {
       "codice": "M-24499",
       "barcode": "199107248",
       "esito_scritta": "AMMESSO",
@@ -8442,6 +9382,36 @@
       "scritta": 29.0,
       "pratica": 20.0,
       "orale": 18.0,
+      "totale": 67.0
+    },
+    {
+      "codice": "M-24663",
+      "barcode": "199107416",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 18.0,
+      "totale": 67.0
+    },
+    {
+      "codice": "M-24710",
+      "barcode": "199106815",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 20.0,
+      "totale": 67.0
+    },
+    {
+      "codice": "M-24800",
+      "barcode": "199107267",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 20.0,
+      "orale": 20.0,
       "totale": 67.0
     },
     {
@@ -8455,8 +9425,108 @@
       "totale": 67.0
     },
     {
+      "codice": "M-25525",
+      "barcode": "199110466",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 17.0,
+      "totale": 67.0
+    },
+    {
+      "codice": "M-25656",
+      "barcode": "199109383",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 20.0,
+      "totale": 67.0
+    },
+    {
+      "codice": "M-25786",
+      "barcode": "199107821",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 19.0,
+      "totale": 67.0
+    },
+    {
+      "codice": "M-26101",
+      "barcode": "199106208",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 17.0,
+      "totale": 67.0
+    },
+    {
+      "codice": "M-26211",
+      "barcode": "199107009",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 20.0,
+      "totale": 67.0
+    },
+    {
       "codice": "M-27489",
       "barcode": "199107139",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 17.0,
+      "totale": 67.0
+    },
+    {
+      "codice": "M-27828",
+      "barcode": "199107323",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 18.0,
+      "totale": 67.0
+    },
+    {
+      "codice": "M-28012",
+      "barcode": "199109425",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 18.0,
+      "totale": 67.0
+    },
+    {
+      "codice": "M-28321",
+      "barcode": "199107031",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 20.0,
+      "totale": 67.0
+    },
+    {
+      "codice": "M-28534",
+      "barcode": "199107265",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 20.0,
+      "totale": 67.0
+    },
+    {
+      "codice": "M-28644",
+      "barcode": "199110971",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 30.0,
@@ -8475,6 +9545,36 @@
       "totale": 67.0
     },
     {
+      "codice": "M-29277",
+      "barcode": "199109421",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 67.0
+    },
+    {
+      "codice": "M-29579",
+      "barcode": "199107270",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 19.0,
+      "totale": 67.0
+    },
+    {
+      "codice": "M-29765",
+      "barcode": "199109464",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 18.0,
+      "totale": 67.0
+    },
+    {
       "codice": "M-29844",
       "barcode": "199109294",
       "esito_scritta": "AMMESSO",
@@ -8485,6 +9585,16 @@
       "totale": 67.0
     },
     {
+      "codice": "M-29992",
+      "barcode": "199109038",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 18.0,
+      "totale": 67.0
+    },
+    {
       "codice": "M-30551",
       "barcode": "199110349",
       "esito_scritta": "AMMESSO",
@@ -8492,6 +9602,36 @@
       "scritta": 30.0,
       "pratica": 18.0,
       "orale": 19.0,
+      "totale": 67.0
+    },
+    {
+      "codice": "M-31518",
+      "barcode": "199107694",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 67.0
+    },
+    {
+      "codice": "M-32439",
+      "barcode": "199107390",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 20.0,
+      "totale": 67.0
+    },
+    {
+      "codice": "M-32665",
+      "barcode": "199109326",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 18.0,
       "totale": 67.0
     },
     {
@@ -11335,6 +12475,26 @@
       "totale": 66.0
     },
     {
+      "codice": "M-13644",
+      "barcode": "199107200",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 16.0,
+      "orale": 20.0,
+      "totale": 66.0
+    },
+    {
+      "codice": "M-14056",
+      "barcode": "199109358",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 20.0,
+      "orale": 19.0,
+      "totale": 66.0
+    },
+    {
       "codice": "M-14395",
       "barcode": "199110419",
       "esito_scritta": "AMMESSO",
@@ -11345,8 +12505,28 @@
       "totale": 66.0
     },
     {
+      "codice": "M-15555",
+      "barcode": "199109058",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 16.0,
+      "totale": 66.0
+    },
+    {
       "codice": "M-17456",
       "barcode": "199110708",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 20.0,
+      "totale": 66.0
+    },
+    {
+      "codice": "M-17701",
+      "barcode": "199109352",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 28.0,
@@ -11385,6 +12565,126 @@
       "totale": 66.0
     },
     {
+      "codice": "M-22492",
+      "barcode": "199109339",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 18.0,
+      "totale": 66.0
+    },
+    {
+      "codice": "M-22990",
+      "barcode": "199110245",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 18.0,
+      "totale": 66.0
+    },
+    {
+      "codice": "M-23151",
+      "barcode": "199110956",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 18.0,
+      "totale": 66.0
+    },
+    {
+      "codice": "M-23284",
+      "barcode": "199107317",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 16.0,
+      "totale": 66.0
+    },
+    {
+      "codice": "M-23439",
+      "barcode": "199110094",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 18.0,
+      "totale": 66.0
+    },
+    {
+      "codice": "M-23491",
+      "barcode": "199109413",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 20.0,
+      "orale": 19.0,
+      "totale": 66.0
+    },
+    {
+      "codice": "M-23514",
+      "barcode": "199107349",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 20.0,
+      "orale": 19.0,
+      "totale": 66.0
+    },
+    {
+      "codice": "M-23818",
+      "barcode": "199110244",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 16.0,
+      "totale": 66.0
+    },
+    {
+      "codice": "M-23867",
+      "barcode": "199107991",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 17.0,
+      "totale": 66.0
+    },
+    {
+      "codice": "M-23878",
+      "barcode": "199106552",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 18.0,
+      "totale": 66.0
+    },
+    {
+      "codice": "M-23909",
+      "barcode": "199109905",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 18.0,
+      "totale": 66.0
+    },
+    {
+      "codice": "M-24568",
+      "barcode": "199110758",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 18.0,
+      "totale": 66.0
+    },
+    {
       "codice": "M-25309",
       "barcode": "199107255",
       "esito_scritta": "AMMESSO",
@@ -11395,6 +12695,26 @@
       "totale": 66.0
     },
     {
+      "codice": "M-26015",
+      "barcode": "199107007",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 18.0,
+      "totale": 66.0
+    },
+    {
+      "codice": "M-26039",
+      "barcode": "199109477",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 16.0,
+      "orale": 20.0,
+      "totale": 66.0
+    },
+    {
       "codice": "M-26157",
       "barcode": "199109293",
       "esito_scritta": "AMMESSO",
@@ -11402,6 +12722,26 @@
       "scritta": 29.0,
       "pratica": 20.0,
       "orale": 17.0,
+      "totale": 66.0
+    },
+    {
+      "codice": "M-26817",
+      "barcode": "199107233",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 18.0,
+      "totale": 66.0
+    },
+    {
+      "codice": "M-27322",
+      "barcode": "199107018",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 18.0,
       "totale": 66.0
     },
     {
@@ -11425,6 +12765,16 @@
       "totale": 66.0
     },
     {
+      "codice": "M-28589",
+      "barcode": "199107297",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 26.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 66.0
+    },
+    {
       "codice": "M-29057",
       "barcode": "199107202",
       "esito_scritta": "AMMESSO",
@@ -11432,6 +12782,46 @@
       "scritta": 28.0,
       "pratica": 20.0,
       "orale": 18.0,
+      "totale": 66.0
+    },
+    {
+      "codice": "M-29488",
+      "barcode": "199107494",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 20.0,
+      "totale": 66.0
+    },
+    {
+      "codice": "M-29527",
+      "barcode": "199110273",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 19.0,
+      "totale": 66.0
+    },
+    {
+      "codice": "M-29679",
+      "barcode": "199106206",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 16.0,
+      "totale": 66.0
+    },
+    {
+      "codice": "M-29745",
+      "barcode": "199110230",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 20.0,
+      "orale": 19.0,
       "totale": 66.0
     },
     {
@@ -11445,6 +12835,56 @@
       "totale": 66.0
     },
     {
+      "codice": "M-30448",
+      "barcode": "199107837",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 16.0,
+      "totale": 66.0
+    },
+    {
+      "codice": "M-31102",
+      "barcode": "199110944",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 17.0,
+      "totale": 66.0
+    },
+    {
+      "codice": "M-31131",
+      "barcode": "199110441",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 18.0,
+      "totale": 66.0
+    },
+    {
+      "codice": "M-31311",
+      "barcode": "199107287",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 20.0,
+      "totale": 66.0
+    },
+    {
+      "codice": "M-32496",
+      "barcode": "199106724",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 17.0,
+      "totale": 66.0
+    },
+    {
       "codice": "M-32574",
       "barcode": "199109897",
       "esito_scritta": "AMMESSO",
@@ -11452,6 +12892,16 @@
       "scritta": 29.0,
       "pratica": 20.0,
       "orale": 17.0,
+      "totale": 66.0
+    },
+    {
+      "codice": "M-33114",
+      "barcode": "199109892",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 19.0,
       "totale": 66.0
     },
     {
@@ -14125,6 +15575,16 @@
       "totale": 65.0
     },
     {
+      "codice": "M-11860",
+      "barcode": "199107318",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 17.0,
+      "totale": 65.0
+    },
+    {
       "codice": "M-13682",
       "barcode": "199107048",
       "esito_scritta": "AMMESSO",
@@ -14132,6 +15592,26 @@
       "scritta": 29.0,
       "pratica": 18.0,
       "orale": 18.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-13796",
+      "barcode": "199107688",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 17.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-13814",
+      "barcode": "199109160",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 16.0,
       "totale": 65.0
     },
     {
@@ -14145,6 +15625,16 @@
       "totale": 65.0
     },
     {
+      "codice": "M-14121",
+      "barcode": "199107667",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 19.0,
+      "totale": 65.0
+    },
+    {
       "codice": "M-14242",
       "barcode": "199110225",
       "esito_scritta": "AMMESSO",
@@ -14152,6 +15642,36 @@
       "scritta": 28.0,
       "pratica": 18.0,
       "orale": 19.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-14335",
+      "barcode": "199111436",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 18.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-16517",
+      "barcode": "199106714",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 15.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-17040",
+      "barcode": "199107343",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 17.0,
       "totale": 65.0
     },
     {
@@ -14165,6 +15685,16 @@
       "totale": 65.0
     },
     {
+      "codice": "M-17815",
+      "barcode": "199107818",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 16.0,
+      "totale": 65.0
+    },
+    {
       "codice": "M-19339",
       "barcode": "199107036",
       "esito_scritta": "AMMESSO",
@@ -14172,6 +15702,46 @@
       "scritta": 26.0,
       "pratica": 20.0,
       "orale": 19.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-19935",
+      "barcode": "199109970",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 18.0,
+      "orale": 20.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-20626",
+      "barcode": "199107062",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 16.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-21036",
+      "barcode": "199109257",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 16.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-21352",
+      "barcode": "199109428",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 15.0,
       "totale": 65.0
     },
     {
@@ -14205,8 +15775,58 @@
       "totale": 65.0
     },
     {
+      "codice": "M-23477",
+      "barcode": "199107945",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 17.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-24081",
+      "barcode": "199107312",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 17.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-24385",
+      "barcode": "199106575",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 25.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 65.0
+    },
+    {
       "codice": "M-24902",
       "barcode": "199107554",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 17.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-25399",
+      "barcode": "199110261",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 17.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-25833",
+      "barcode": "199106571",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 28.0,
@@ -14225,6 +15845,136 @@
       "totale": 65.0
     },
     {
+      "codice": "M-27705",
+      "barcode": "199107231",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 16.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-28034",
+      "barcode": "199107073",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 18.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-28282",
+      "barcode": "199107218",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 16.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-28364",
+      "barcode": "199107374",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 16.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-28400",
+      "barcode": "199107201",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 18.0,
+      "orale": 20.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-28489",
+      "barcode": "199107673",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 16.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-28842",
+      "barcode": "199107230",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 18.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-28925",
+      "barcode": "199110425",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 16.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-29004",
+      "barcode": "199107440",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 18.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-29658",
+      "barcode": "199110259",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 20.0,
+      "orale": 18.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-30653",
+      "barcode": "199107426",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 18.0,
+      "orale": 20.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-32034",
+      "barcode": "199109332",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 16.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-32247",
+      "barcode": "199109468",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 17.0,
+      "totale": 65.0
+    },
+    {
       "codice": "M-32876",
       "barcode": "199110936",
       "esito_scritta": "AMMESSO",
@@ -14232,6 +15982,16 @@
       "scritta": 28.0,
       "pratica": 20.0,
       "orale": 17.0,
+      "totale": 65.0
+    },
+    {
+      "codice": "M-33610",
+      "barcode": "199107446",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 16.0,
+      "orale": 20.0,
       "totale": 65.0
     },
     {
@@ -16435,6 +18195,216 @@
       "totale": 64.0
     },
     {
+      "codice": "M-13794",
+      "barcode": "199107163",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 16.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-13852",
+      "barcode": "199107167",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 15.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-17637",
+      "barcode": "199109289",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 16.0,
+      "orale": 18.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-17708",
+      "barcode": "199109258",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 20.0,
+      "orale": 17.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-17898",
+      "barcode": "199109437",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 20.0,
+      "orale": 17.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-21374",
+      "barcode": "199107266",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 15.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-21389",
+      "barcode": "199109466",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 16.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-21498",
+      "barcode": "199109370",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 18.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-21519",
+      "barcode": "199107665",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 16.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-2152",
+      "barcode": "199107037",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 17.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-22053",
+      "barcode": "199107070",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 20.0,
+      "orale": 14.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-22122",
+      "barcode": "199110282",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 18.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-23282",
+      "barcode": "199109473",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 16.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-23594",
+      "barcode": "199109960",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 16.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-23876",
+      "barcode": "199109431",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 17.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-23892",
+      "barcode": "199107396",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 15.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-23957",
+      "barcode": "199107064",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 18.0,
+      "orale": 19.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-24361",
+      "barcode": "199110266",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 17.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-24887",
+      "barcode": "199106818",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 16.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-24900",
+      "barcode": "199107296",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 15.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-26302",
+      "barcode": "199111164",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 20.0,
+      "orale": 17.0,
+      "totale": 64.0
+    },
+    {
       "codice": "M-26316",
       "barcode": "199107206",
       "esito_scritta": "AMMESSO",
@@ -16442,6 +18412,16 @@
       "scritta": 29.0,
       "pratica": 18.0,
       "orale": 17.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-27195",
+      "barcode": "199107076",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 15.0,
       "totale": 64.0
     },
     {
@@ -16455,6 +18435,96 @@
       "totale": 64.0
     },
     {
+      "codice": "M-27527",
+      "barcode": "199109351",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 15.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-27799",
+      "barcode": "199109432",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 17.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-28072",
+      "barcode": "199107780",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 16.0,
+      "orale": 20.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-28416",
+      "barcode": "199110139",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 16.0,
+      "orale": 19.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-29013",
+      "barcode": "199109390",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 17.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-29165",
+      "barcode": "199109460",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 20.0,
+      "orale": 17.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-29202",
+      "barcode": "199109306",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 17.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-29280",
+      "barcode": "199107846",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 15.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-30904",
+      "barcode": "199107140",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 15.0,
+      "totale": 64.0
+    },
+    {
       "codice": "M-31172",
       "barcode": "199107219",
       "esito_scritta": "AMMESSO",
@@ -16462,6 +18532,16 @@
       "scritta": 29.0,
       "pratica": 16.0,
       "orale": 19.0,
+      "totale": 64.0
+    },
+    {
+      "codice": "M-31526",
+      "barcode": "199109408",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 16.0,
+      "orale": 18.0,
       "totale": 64.0
     },
     {
@@ -18365,6 +20445,46 @@
       "totale": 63.0
     },
     {
+      "codice": "M-13540",
+      "barcode": "199106850",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 26.0,
+      "pratica": 18.0,
+      "orale": 19.0,
+      "totale": 63.0
+    },
+    {
+      "codice": "M-13548",
+      "barcode": "199110576",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 14.0,
+      "orale": 20.0,
+      "totale": 63.0
+    },
+    {
+      "codice": "M-13622",
+      "barcode": "199107431",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 20.0,
+      "orale": 14.0,
+      "totale": 63.0
+    },
+    {
+      "codice": "M-13679",
+      "barcode": "199109344",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 16.0,
+      "totale": 63.0
+    },
+    {
       "codice": "M-14181",
       "barcode": "199107015",
       "esito_scritta": "AMMESSO",
@@ -18385,6 +20505,36 @@
       "totale": 63.0
     },
     {
+      "codice": "M-21323",
+      "barcode": "199110240",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 17.0,
+      "totale": 63.0
+    },
+    {
+      "codice": "M-21461",
+      "barcode": "199107693",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 16.0,
+      "orale": 17.0,
+      "totale": 63.0
+    },
+    {
+      "codice": "M-22114",
+      "barcode": "199107847",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 24.0,
+      "pratica": 20.0,
+      "orale": 19.0,
+      "totale": 63.0
+    },
+    {
       "codice": "M-22321",
       "barcode": "199107845",
       "esito_scritta": "AMMESSO",
@@ -18392,6 +20542,46 @@
       "scritta": 30.0,
       "pratica": 18.0,
       "orale": 15.0,
+      "totale": 63.0
+    },
+    {
+      "codice": "M-22327",
+      "barcode": "199107035",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 15.0,
+      "totale": 63.0
+    },
+    {
+      "codice": "M-23374",
+      "barcode": "199109307",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 20.0,
+      "orale": 16.0,
+      "totale": 63.0
+    },
+    {
+      "codice": "M-23469",
+      "barcode": "199110234",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 25.0,
+      "pratica": 18.0,
+      "orale": 20.0,
+      "totale": 63.0
+    },
+    {
+      "codice": "M-23821",
+      "barcode": "199110079",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 17.0,
       "totale": 63.0
     },
     {
@@ -18415,12 +20605,112 @@
       "totale": 63.0
     },
     {
+      "codice": "M-24088",
+      "barcode": "199109201",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 16.0,
+      "totale": 63.0
+    },
+    {
+      "codice": "M-24596",
+      "barcode": "199107835",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 18.0,
+      "orale": 18.0,
+      "totale": 63.0
+    },
+    {
+      "codice": "M-24789",
+      "barcode": "199111437",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 16.0,
+      "orale": 19.0,
+      "totale": 63.0
+    },
+    {
+      "codice": "M-25470",
+      "barcode": "199107338",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 15.0,
+      "totale": 63.0
+    },
+    {
+      "codice": "M-25945",
+      "barcode": "199107376",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 17.0,
+      "totale": 63.0
+    },
+    {
+      "codice": "M-25980",
+      "barcode": "199110585",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 17.0,
+      "totale": 63.0
+    },
+    {
+      "codice": "M-26127",
+      "barcode": "199107207",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 18.0,
+      "orale": 18.0,
+      "totale": 63.0
+    },
+    {
       "codice": "M-26408",
       "barcode": "199109095",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 29.0,
       "pratica": 16.0,
+      "orale": 18.0,
+      "totale": 63.0
+    },
+    {
+      "codice": "M-27015",
+      "barcode": "199107969",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 16.0,
+      "orale": 19.0,
+      "totale": 63.0
+    },
+    {
+      "codice": "M-27383",
+      "barcode": "199107781",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 17.0,
+      "totale": 63.0
+    },
+    {
+      "codice": "M-27570",
+      "barcode": "199109899",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 25.0,
+      "pratica": 20.0,
       "orale": 18.0,
       "totale": 63.0
     },
@@ -18435,8 +20725,28 @@
       "totale": 63.0
     },
     {
+      "codice": "M-27860",
+      "barcode": "199111355",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 17.0,
+      "totale": 63.0
+    },
+    {
       "codice": "M-28172",
       "barcode": "199110083",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 20.0,
+      "orale": 16.0,
+      "totale": 63.0
+    },
+    {
+      "codice": "M-28378",
+      "barcode": "199107257",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 27.0,
@@ -18455,6 +20765,46 @@
       "totale": 63.0
     },
     {
+      "codice": "M-29212",
+      "barcode": "199107401",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 15.0,
+      "totale": 63.0
+    },
+    {
+      "codice": "M-29344",
+      "barcode": "199109961",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 16.0,
+      "orale": 17.0,
+      "totale": 63.0
+    },
+    {
+      "codice": "M-30908",
+      "barcode": "199110992",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 20.0,
+      "orale": 16.0,
+      "totale": 63.0
+    },
+    {
+      "codice": "M-32018",
+      "barcode": "199110354",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 16.0,
+      "totale": 63.0
+    },
+    {
       "codice": "M-32284",
       "barcode": "199109372",
       "esito_scritta": "AMMESSO",
@@ -18462,6 +20812,16 @@
       "scritta": 28.0,
       "pratica": 18.0,
       "orale": 17.0,
+      "totale": 63.0
+    },
+    {
+      "codice": "M-32729",
+      "barcode": "199109388",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 20.0,
+      "orale": 16.0,
       "totale": 63.0
     },
     {
@@ -18582,6 +20942,16 @@
       "scritta": 27.0,
       "pratica": 18.0,
       "orale": 17.0,
+      "totale": 62.0
+    },
+    {
+      "codice": "A-26099",
+      "barcode": "199109688",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 16.0,
       "totale": 62.0
     },
     {
@@ -20375,6 +22745,26 @@
       "totale": 62.0
     },
     {
+      "codice": "M-13895",
+      "barcode": "199107214",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 26.0,
+      "pratica": 20.0,
+      "orale": 16.0,
+      "totale": 62.0
+    },
+    {
+      "codice": "M-16463",
+      "barcode": "199109359",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 24.0,
+      "pratica": 20.0,
+      "orale": 18.0,
+      "totale": 62.0
+    },
+    {
       "codice": "M-17142",
       "barcode": "199109052",
       "esito_scritta": "AMMESSO",
@@ -20395,6 +22785,46 @@
       "totale": 62.0
     },
     {
+      "codice": "M-17948",
+      "barcode": "199107173",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 14.0,
+      "totale": 62.0
+    },
+    {
+      "codice": "M-19703",
+      "barcode": "199107038",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 16.0,
+      "totale": 62.0
+    },
+    {
+      "codice": "M-21484",
+      "barcode": "199109286",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 14.0,
+      "totale": 62.0
+    },
+    {
+      "codice": "M-21592",
+      "barcode": "199110257",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 14.0,
+      "totale": 62.0
+    },
+    {
       "codice": "M-21883",
       "barcode": "199110430",
       "esito_scritta": "AMMESSO",
@@ -20402,6 +22832,46 @@
       "scritta": 27.0,
       "pratica": 18.0,
       "orale": 17.0,
+      "totale": 62.0
+    },
+    {
+      "codice": "M-21889",
+      "barcode": "199107580",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 18.0,
+      "orale": 17.0,
+      "totale": 62.0
+    },
+    {
+      "codice": "M-22716",
+      "barcode": "199107340",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 16.0,
+      "totale": 62.0
+    },
+    {
+      "codice": "M-23243",
+      "barcode": "199107247",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 25.0,
+      "pratica": 18.0,
+      "orale": 19.0,
+      "totale": 62.0
+    },
+    {
+      "codice": "M-24472",
+      "barcode": "199109329",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 16.0,
       "totale": 62.0
     },
     {
@@ -20415,6 +22885,136 @@
       "totale": 62.0
     },
     {
+      "codice": "M-27460",
+      "barcode": "199109313",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 16.0,
+      "totale": 62.0
+    },
+    {
+      "codice": "M-27847",
+      "barcode": "199107305",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 18.0,
+      "orale": 17.0,
+      "totale": 62.0
+    },
+    {
+      "codice": "M-28110",
+      "barcode": "199107028",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 20.0,
+      "orale": 14.0,
+      "totale": 62.0
+    },
+    {
+      "codice": "M-29653",
+      "barcode": "199107574",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 16.0,
+      "orale": 18.0,
+      "totale": 62.0
+    },
+    {
+      "codice": "M-29815",
+      "barcode": "199107258",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 16.0,
+      "totale": 62.0
+    },
+    {
+      "codice": "M-30035",
+      "barcode": "199109848",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 26.0,
+      "pratica": 18.0,
+      "orale": 18.0,
+      "totale": 62.0
+    },
+    {
+      "codice": "M-30453",
+      "barcode": "199109404",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 26.0,
+      "pratica": 16.0,
+      "orale": 20.0,
+      "totale": 62.0
+    },
+    {
+      "codice": "M-30967",
+      "barcode": "199110260",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 18.0,
+      "orale": 14.0,
+      "totale": 62.0
+    },
+    {
+      "codice": "M-31036",
+      "barcode": "199109036",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 18.0,
+      "orale": 17.0,
+      "totale": 62.0
+    },
+    {
+      "codice": "M-31132",
+      "barcode": "199107033",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 26.0,
+      "pratica": 18.0,
+      "orale": 18.0,
+      "totale": 62.0
+    },
+    {
+      "codice": "M-31530",
+      "barcode": "199109416",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 20.0,
+      "orale": 15.0,
+      "totale": 62.0
+    },
+    {
+      "codice": "M-32472",
+      "barcode": "199107213",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 16.0,
+      "totale": 62.0
+    },
+    {
+      "codice": "M-32707",
+      "barcode": "199110105",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 15.0,
+      "totale": 62.0
+    },
+    {
       "codice": "M-32918",
       "barcode": "199106554",
       "esito_scritta": "AMMESSO",
@@ -20422,6 +23022,26 @@
       "scritta": 29.0,
       "pratica": 18.0,
       "orale": 15.0,
+      "totale": 62.0
+    },
+    {
+      "codice": "M-33717",
+      "barcode": "199110596",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 22.0,
+      "pratica": 20.0,
+      "orale": 20.0,
+      "totale": 62.0
+    },
+    {
+      "codice": "M-9523",
+      "barcode": "199110988",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 16.0,
       "totale": 62.0
     },
     {
@@ -21755,8 +24375,88 @@
       "totale": 61.0
     },
     {
+      "codice": "M-14464",
+      "barcode": "199107404",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 14.0,
+      "orale": 20.0,
+      "totale": 61.0
+    },
+    {
       "codice": "M-16877",
       "barcode": "199107321",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 16.0,
+      "orale": 18.0,
+      "totale": 61.0
+    },
+    {
+      "codice": "M-17316",
+      "barcode": "199109047",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 16.0,
+      "orale": 16.0,
+      "totale": 61.0
+    },
+    {
+      "codice": "M-20708",
+      "barcode": "199107385",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 14.0,
+      "orale": 18.0,
+      "totale": 61.0
+    },
+    {
+      "codice": "M-22420",
+      "barcode": "199107158",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 26.0,
+      "pratica": 20.0,
+      "orale": 15.0,
+      "totale": 61.0
+    },
+    {
+      "codice": "M-23352",
+      "barcode": "199107348",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 26.0,
+      "pratica": 20.0,
+      "orale": 15.0,
+      "totale": 61.0
+    },
+    {
+      "codice": "M-23866",
+      "barcode": "199107166",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 25.0,
+      "pratica": 20.0,
+      "orale": 16.0,
+      "totale": 61.0
+    },
+    {
+      "codice": "M-24096",
+      "barcode": "199109267",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 16.0,
+      "orale": 18.0,
+      "totale": 61.0
+    },
+    {
+      "codice": "M-24187",
+      "barcode": "199107455",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 27.0,
@@ -21775,6 +24475,56 @@
       "totale": 61.0
     },
     {
+      "codice": "M-26516",
+      "barcode": "199107143",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 15.0,
+      "totale": 61.0
+    },
+    {
+      "codice": "M-26932",
+      "barcode": "199107341",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 18.0,
+      "orale": 16.0,
+      "totale": 61.0
+    },
+    {
+      "codice": "M-26938",
+      "barcode": "199107121",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 14.0,
+      "orale": 20.0,
+      "totale": 61.0
+    },
+    {
+      "codice": "M-28645",
+      "barcode": "199107838",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 25.0,
+      "pratica": 16.0,
+      "orale": 20.0,
+      "totale": 61.0
+    },
+    {
+      "codice": "M-28663",
+      "barcode": "199110984",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 30.0,
+      "pratica": 16.0,
+      "orale": 15.0,
+      "totale": 61.0
+    },
+    {
       "codice": "M-28698",
       "barcode": "199109376",
       "esito_scritta": "AMMESSO",
@@ -21785,12 +24535,62 @@
       "totale": 61.0
     },
     {
+      "codice": "M-28930",
+      "barcode": "199109959",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 15.0,
+      "totale": 61.0
+    },
+    {
+      "codice": "M-29369",
+      "barcode": "199107126",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 20.0,
+      "orale": 14.0,
+      "totale": 61.0
+    },
+    {
+      "codice": "M-29818",
+      "barcode": "199107227",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 15.0,
+      "totale": 61.0
+    },
+    {
       "codice": "M-30012",
       "barcode": "199109406",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 26.0,
       "pratica": 18.0,
+      "orale": 17.0,
+      "totale": 61.0
+    },
+    {
+      "codice": "M-30195",
+      "barcode": "199110089",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 18.0,
+      "orale": 14.0,
+      "totale": 61.0
+    },
+    {
+      "codice": "M-30964",
+      "barcode": "199107368",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 16.0,
       "orale": 17.0,
       "totale": 61.0
     },
@@ -21815,6 +24615,46 @@
       "totale": 61.0
     },
     {
+      "codice": "M-31907",
+      "barcode": "199107129",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 25.0,
+      "pratica": 16.0,
+      "orale": 20.0,
+      "totale": 61.0
+    },
+    {
+      "codice": "M-31914",
+      "barcode": "199107577",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 25.0,
+      "pratica": 16.0,
+      "orale": 20.0,
+      "totale": 61.0
+    },
+    {
+      "codice": "M-32078",
+      "barcode": "199107405",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 16.0,
+      "orale": 16.0,
+      "totale": 61.0
+    },
+    {
+      "codice": "M-32108",
+      "barcode": "199109323",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 26.0,
+      "pratica": 20.0,
+      "orale": 15.0,
+      "totale": 61.0
+    },
+    {
       "codice": "M-32199",
       "barcode": "199106854",
       "esito_scritta": "AMMESSO",
@@ -21827,6 +24667,16 @@
     {
       "codice": "M-32320",
       "barcode": "199111160",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 20.0,
+      "orale": 14.0,
+      "totale": 61.0
+    },
+    {
+      "codice": "M-32395",
+      "barcode": "199110093",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 27.0,
@@ -22665,6 +25515,76 @@
       "totale": 60.0
     },
     {
+      "codice": "M-13556",
+      "barcode": "199109967",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 16.0,
+      "orale": 15.0,
+      "totale": 60.0
+    },
+    {
+      "codice": "M-13858",
+      "barcode": "199109048",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 25.0,
+      "pratica": 18.0,
+      "orale": 17.0,
+      "totale": 60.0
+    },
+    {
+      "codice": "M-14423",
+      "barcode": "199106794",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 14.0,
+      "orale": 18.0,
+      "totale": 60.0
+    },
+    {
+      "codice": "M-14483",
+      "barcode": "199107292",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 16.0,
+      "orale": 17.0,
+      "totale": 60.0
+    },
+    {
+      "codice": "M-16687",
+      "barcode": "199107014",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 14.0,
+      "totale": 60.0
+    },
+    {
+      "codice": "M-22932",
+      "barcode": "199107298",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 14.0,
+      "totale": 60.0
+    },
+    {
+      "codice": "M-23940",
+      "barcode": "199107232",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 14.0,
+      "orale": 17.0,
+      "totale": 60.0
+    },
+    {
       "codice": "M-24023",
       "barcode": "199109415",
       "esito_scritta": "AMMESSO",
@@ -22675,8 +25595,98 @@
       "totale": 60.0
     },
     {
+      "codice": "M-25799",
+      "barcode": "199107243",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 14.0,
+      "totale": 60.0
+    },
+    {
+      "codice": "M-26427",
+      "barcode": "199106725",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 26.0,
+      "pratica": 18.0,
+      "orale": 16.0,
+      "totale": 60.0
+    },
+    {
       "codice": "M-27456",
       "barcode": "199109357",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 26.0,
+      "pratica": 16.0,
+      "orale": 18.0,
+      "totale": 60.0
+    },
+    {
+      "codice": "M-28083",
+      "barcode": "199107350",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 14.0,
+      "totale": 60.0
+    },
+    {
+      "codice": "M-29046",
+      "barcode": "199107072",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 25.0,
+      "pratica": 18.0,
+      "orale": 17.0,
+      "totale": 60.0
+    },
+    {
+      "codice": "M-29793",
+      "barcode": "199107225",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 16.0,
+      "orale": 16.0,
+      "totale": 60.0
+    },
+    {
+      "codice": "M-30247",
+      "barcode": "199107962",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 26.0,
+      "pratica": 20.0,
+      "orale": 14.0,
+      "totale": 60.0
+    },
+    {
+      "codice": "M-31545",
+      "barcode": "199109906",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 26.0,
+      "pratica": 14.0,
+      "orale": 20.0,
+      "totale": 60.0
+    },
+    {
+      "codice": "M-31682",
+      "barcode": "199107237",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 18.0,
+      "orale": 14.0,
+      "totale": 60.0
+    },
+    {
+      "codice": "M-32863",
+      "barcode": "199109387",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 26.0,
@@ -23505,6 +26515,36 @@
       "totale": 59.0
     },
     {
+      "codice": "M-16481",
+      "barcode": "199106793",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 29.0,
+      "pratica": 16.0,
+      "orale": 14.0,
+      "totale": 59.0
+    },
+    {
+      "codice": "M-16570",
+      "barcode": "199110572",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 16.0,
+      "orale": 16.0,
+      "totale": 59.0
+    },
+    {
+      "codice": "M-17731",
+      "barcode": "199109595",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 24.0,
+      "pratica": 20.0,
+      "orale": 15.0,
+      "totale": 59.0
+    },
+    {
       "codice": "M-23750",
       "barcode": "199110356",
       "esito_scritta": "AMMESSO",
@@ -23542,6 +26582,36 @@
       "scritta": 23.0,
       "pratica": 18.0,
       "orale": 18.0,
+      "totale": 59.0
+    },
+    {
+      "codice": "M-30209",
+      "barcode": "199107463",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 25.0,
+      "pratica": 18.0,
+      "orale": 16.0,
+      "totale": 59.0
+    },
+    {
+      "codice": "M-31280",
+      "barcode": "199107027",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 26.0,
+      "pratica": 18.0,
+      "orale": 15.0,
+      "totale": 59.0
+    },
+    {
+      "codice": "M-31543",
+      "barcode": "199110565",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 26.0,
+      "pratica": 18.0,
+      "orale": 15.0,
       "totale": 59.0
     },
     {
@@ -23885,6 +26955,16 @@
       "totale": 58.0
     },
     {
+      "codice": "F-28470",
+      "barcode": "199111780",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 14.0,
+      "orale": 17.0,
+      "totale": 58.0
+    },
+    {
       "codice": "F-33217",
       "barcode": "199111721",
       "esito_scritta": "AMMESSO",
@@ -24145,6 +27225,26 @@
       "totale": 58.0
     },
     {
+      "codice": "M-23582",
+      "barcode": "199107307",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 14.0,
+      "orale": 17.0,
+      "totale": 58.0
+    },
+    {
+      "codice": "M-23891",
+      "barcode": "199109159",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 28.0,
+      "pratica": 14.0,
+      "orale": 16.0,
+      "totale": 58.0
+    },
+    {
       "codice": "M-26788",
       "barcode": "199106810",
       "esito_scritta": "AMMESSO",
@@ -24155,12 +27255,42 @@
       "totale": 58.0
     },
     {
+      "codice": "M-28050",
+      "barcode": "199107382",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 25.0,
+      "pratica": 18.0,
+      "orale": 15.0,
+      "totale": 58.0
+    },
+    {
+      "codice": "M-28745",
+      "barcode": "199107347",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 26.0,
+      "pratica": 18.0,
+      "orale": 14.0,
+      "totale": 58.0
+    },
+    {
       "codice": "M-28849",
       "barcode": "199109393",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 28.0,
       "pratica": 16.0,
+      "orale": 14.0,
+      "totale": 58.0
+    },
+    {
+      "codice": "M-32276",
+      "barcode": "199107460",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 24.0,
+      "pratica": 20.0,
       "orale": 14.0,
       "totale": 58.0
     },
@@ -24595,6 +27725,26 @@
       "totale": 57.0
     },
     {
+      "codice": "M-23771",
+      "barcode": "199107442",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 24.0,
+      "pratica": 18.0,
+      "orale": 15.0,
+      "totale": 57.0
+    },
+    {
+      "codice": "M-33306",
+      "barcode": "199110122",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 23.0,
+      "pratica": 16.0,
+      "orale": 18.0,
+      "totale": 57.0
+    },
+    {
       "codice": "A-31716",
       "barcode": "199105963",
       "esito_scritta": "AMMESSO",
@@ -24825,6 +27975,36 @@
       "totale": 56.0
     },
     {
+      "codice": "M-26532",
+      "barcode": "199107114",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 26.0,
+      "pratica": 14.0,
+      "orale": 16.0,
+      "totale": 56.0
+    },
+    {
+      "codice": "M-26998",
+      "barcode": "199107427",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 23.0,
+      "pratica": 18.0,
+      "orale": 15.0,
+      "totale": 56.0
+    },
+    {
+      "codice": "M-27161",
+      "barcode": "199109889",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 24.0,
+      "pratica": 16.0,
+      "orale": 16.0,
+      "totale": 56.0
+    },
+    {
       "codice": "B-26555",
       "barcode": "199106986",
       "esito_scritta": "AMMESSO",
@@ -24952,6 +28132,36 @@
       "scritta": 24.0,
       "pratica": 14.0,
       "orale": 17.0,
+      "totale": 55.0
+    },
+    {
+      "codice": "M-22554",
+      "barcode": "199110973",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 23.0,
+      "pratica": 16.0,
+      "orale": 16.0,
+      "totale": 55.0
+    },
+    {
+      "codice": "M-23517",
+      "barcode": "199109287",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 14.0,
+      "orale": 14.0,
+      "totale": 55.0
+    },
+    {
+      "codice": "M-24703",
+      "barcode": "199109259",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 27.0,
+      "pratica": 14.0,
+      "orale": 14.0,
       "totale": 55.0
     },
     {
@@ -25135,8 +28345,38 @@
       "totale": 52.0
     },
     {
+      "codice": "M-26045",
+      "barcode": "199107826",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 24.0,
+      "pratica": 14.0,
+      "orale": 14.0,
+      "totale": 52.0
+    },
+    {
       "codice": "C-27364",
       "barcode": "199105758",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 23.0,
+      "pratica": 14.0,
+      "orale": 14.0,
+      "totale": 51.0
+    },
+    {
+      "codice": "M-16774",
+      "barcode": "199107334",
+      "esito_scritta": "AMMESSO",
+      "esito_pratica": "AMMESSO",
+      "scritta": 22.0,
+      "pratica": 14.0,
+      "orale": 15.0,
+      "totale": 51.0
+    },
+    {
+      "codice": "M-27422",
+      "barcode": "199110222",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 23.0,
@@ -25235,58 +28475,8 @@
       "totale": 50.0
     },
     {
-      "codice": "M-11707",
-      "barcode": "199109384",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
       "codice": "M-11904",
       "barcode": "199110432",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-12012",
-      "barcode": "199110107",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-13398",
-      "barcode": "199109044",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-13476",
-      "barcode": "199110108",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-13511",
-      "barcode": "199110939",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 30.0,
@@ -25335,38 +28525,8 @@
       "totale": 50.0
     },
     {
-      "codice": "M-14459",
-      "barcode": "199107968",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
       "codice": "M-14554",
       "barcode": "199111152",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-15555",
-      "barcode": "199109058",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-16517",
-      "barcode": "199106714",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 30.0,
@@ -25385,58 +28545,8 @@
       "totale": 50.0
     },
     {
-      "codice": "M-16685",
-      "barcode": "199107306",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-17053",
-      "barcode": "199107165",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-17076",
-      "barcode": "199109315",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-17502",
-      "barcode": "199106740",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
       "codice": "M-17569",
       "barcode": "199107362",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-17631",
-      "barcode": "199107044",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 30.0,
@@ -25455,98 +28565,8 @@
       "totale": 50.0
     },
     {
-      "codice": "M-17695",
-      "barcode": "199110235",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-17742",
-      "barcode": "199110577",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-19650",
-      "barcode": "199109377",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-21352",
-      "barcode": "199109428",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-22001",
-      "barcode": "199110990",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-22053",
-      "barcode": "199107070",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-22537",
-      "barcode": "199110959",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
       "codice": "M-22540",
       "barcode": "199110940",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-22572",
-      "barcode": "199107104",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-22603",
-      "barcode": "199109367",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 30.0,
@@ -25575,58 +28595,8 @@
       "totale": 50.0
     },
     {
-      "codice": "M-22920",
-      "barcode": "199107316",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-23244",
-      "barcode": "199109901",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-23284",
-      "barcode": "199107317",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-23366",
-      "barcode": "199107331",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
       "codice": "M-23422",
       "barcode": "199107319",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-23818",
-      "barcode": "199110244",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 30.0,
@@ -25655,108 +28625,8 @@
       "totale": 50.0
     },
     {
-      "codice": "M-24543",
-      "barcode": "199109890",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-24588",
-      "barcode": "199107408",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-25411",
-      "barcode": "199109136",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-25480",
-      "barcode": "199110946",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-25525",
-      "barcode": "199110466",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-25575",
-      "barcode": "199110747",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-26101",
-      "barcode": "199106208",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-26185",
-      "barcode": "199109392",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-26552",
-      "barcode": "199111148",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
       "codice": "M-26846",
       "barcode": "199109268",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-27014",
-      "barcode": "199107371",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 30.0,
@@ -25795,16 +28665,6 @@
       "totale": 50.0
     },
     {
-      "codice": "M-27816",
-      "barcode": "199107107",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
       "codice": "M-28214",
       "barcode": "199107714",
       "esito_scritta": "AMMESSO",
@@ -25815,58 +28675,8 @@
       "totale": 50.0
     },
     {
-      "codice": "M-28644",
-      "barcode": "199110971",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-29178",
-      "barcode": "199107686",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
       "codice": "M-29599",
       "barcode": "199110080",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-29626",
-      "barcode": "199110991",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-29679",
-      "barcode": "199106206",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-29922",
-      "barcode": "199109386",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 30.0,
@@ -25905,46 +28715,6 @@
       "totale": 50.0
     },
     {
-      "codice": "M-30343",
-      "barcode": "199110547",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-30448",
-      "barcode": "199107837",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-30532",
-      "barcode": "199109371",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-31005",
-      "barcode": "199107209",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
       "codice": "M-31294",
       "barcode": "199107731",
       "esito_scritta": "AMMESSO",
@@ -25955,58 +28725,8 @@
       "totale": 50.0
     },
     {
-      "codice": "M-31606",
-      "barcode": "199109482",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
       "codice": "M-32004",
       "barcode": "199107691",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-32636",
-      "barcode": "199107398",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-32681",
-      "barcode": "199107109",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-32696",
-      "barcode": "199107116",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 50.0
-    },
-    {
-      "codice": "M-32881",
-      "barcode": "199107024",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 30.0,
@@ -28825,36 +31545,6 @@
       "totale": 49.0
     },
     {
-      "codice": "M-11865",
-      "barcode": "199106715",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-11966",
-      "barcode": "199109434",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-13367",
-      "barcode": "199109397",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
       "codice": "M-13505",
       "barcode": "199107761",
       "esito_scritta": "AMMESSO",
@@ -28875,68 +31565,8 @@
       "totale": 49.0
     },
     {
-      "codice": "M-13622",
-      "barcode": "199107431",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
       "codice": "M-13727",
       "barcode": "199110124",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-13807",
-      "barcode": "199106555",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-13814",
-      "barcode": "199109160",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-13852",
-      "barcode": "199107167",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-13956",
-      "barcode": "199105800",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-14286",
-      "barcode": "199110113",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 29.0,
@@ -28965,16 +31595,6 @@
       "totale": 49.0
     },
     {
-      "codice": "M-15237",
-      "barcode": "199107445",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
       "codice": "M-16445",
       "barcode": "199109435",
       "esito_scritta": "AMMESSO",
@@ -28995,48 +31615,8 @@
       "totale": 49.0
     },
     {
-      "codice": "M-16506",
-      "barcode": "199107043",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-16590",
-      "barcode": "199107422",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
       "codice": "M-17018",
       "barcode": "199110353",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-17448",
-      "barcode": "199110750",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-17815",
-      "barcode": "199107818",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 29.0,
@@ -29065,86 +31645,6 @@
       "totale": 49.0
     },
     {
-      "codice": "M-20119",
-      "barcode": "199106578",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-20626",
-      "barcode": "199107062",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-20849",
-      "barcode": "199109295",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-21036",
-      "barcode": "199109257",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-21350",
-      "barcode": "199109345",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-21374",
-      "barcode": "199107266",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-21812",
-      "barcode": "199111434",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-21875",
-      "barcode": "199110433",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
       "codice": "M-21903",
       "barcode": "199109835",
       "esito_scritta": "AMMESSO",
@@ -29165,38 +31665,8 @@
       "totale": 49.0
     },
     {
-      "codice": "M-22278",
-      "barcode": "199110983",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
       "codice": "M-22326",
       "barcode": "199109907",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-22331",
-      "barcode": "199109279",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-22428",
-      "barcode": "199109269",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 29.0,
@@ -29235,36 +31705,6 @@
       "totale": 49.0
     },
     {
-      "codice": "M-23741",
-      "barcode": "199110258",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-23867",
-      "barcode": "199107991",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-23892",
-      "barcode": "199107396",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
       "codice": "M-23938",
       "barcode": "199109203",
       "esito_scritta": "AMMESSO",
@@ -29277,46 +31717,6 @@
     {
       "codice": "M-24313",
       "barcode": "199106812",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-24663",
-      "barcode": "199107416",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-24858",
-      "barcode": "199107592",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-24900",
-      "barcode": "199107296",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-26359",
-      "barcode": "199110931",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 29.0,
@@ -29355,48 +31755,8 @@
       "totale": 49.0
     },
     {
-      "codice": "M-27195",
-      "barcode": "199107076",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
       "codice": "M-27360",
       "barcode": "199106849",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-27527",
-      "barcode": "199109351",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-27634",
-      "barcode": "199110262",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-27705",
-      "barcode": "199107231",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 29.0,
@@ -29425,78 +31785,8 @@
       "totale": 49.0
     },
     {
-      "codice": "M-27828",
-      "barcode": "199107323",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-28012",
-      "barcode": "199109425",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
       "codice": "M-28038",
       "barcode": "199109833",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-28282",
-      "barcode": "199107218",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-28364",
-      "barcode": "199107374",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-28489",
-      "barcode": "199107673",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-28925",
-      "barcode": "199110425",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-29280",
-      "barcode": "199107846",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 29.0,
@@ -29545,56 +31835,6 @@
       "totale": 49.0
     },
     {
-      "codice": "M-29628",
-      "barcode": "199109834",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-29765",
-      "barcode": "199109464",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-29851",
-      "barcode": "199107439",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-29992",
-      "barcode": "199109038",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-30030",
-      "barcode": "199107588",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
       "codice": "M-30055",
       "barcode": "199106660",
       "esito_scritta": "AMMESSO",
@@ -29615,38 +31855,8 @@
       "totale": 49.0
     },
     {
-      "codice": "M-30904",
-      "barcode": "199107140",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
       "codice": "M-30942",
       "barcode": "199110582",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-31102",
-      "barcode": "199110944",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-31304",
-      "barcode": "199110132",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 29.0,
@@ -29675,48 +31885,8 @@
       "totale": 49.0
     },
     {
-      "codice": "M-32034",
-      "barcode": "199109332",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
       "codice": "M-32317",
       "barcode": "199107378",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-32496",
-      "barcode": "199106724",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-32665",
-      "barcode": "199109326",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 49.0
-    },
-    {
-      "codice": "M-33160",
-      "barcode": "199109831",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 29.0,
@@ -32145,58 +34315,8 @@
       "totale": 48.0
     },
     {
-      "codice": "M-11860",
-      "barcode": "199107318",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-13508",
-      "barcode": "199109423",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
       "codice": "M-13577",
       "barcode": "199109325",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-13794",
-      "barcode": "199107163",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-13796",
-      "barcode": "199107688",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-13915",
-      "barcode": "199110241",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 30.0,
@@ -32215,158 +34335,8 @@
       "totale": 48.0
     },
     {
-      "codice": "M-14116",
-      "barcode": "199107216",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-14236",
-      "barcode": "199107335",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
       "codice": "M-16747",
       "barcode": "199107144",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-17040",
-      "barcode": "199107343",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-17370",
-      "barcode": "199110243",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-17948",
-      "barcode": "199107173",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-21381",
-      "barcode": "199109321",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-21389",
-      "barcode": "199109466",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-21436",
-      "barcode": "199109049",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-21484",
-      "barcode": "199109286",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-21519",
-      "barcode": "199107665",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-21538",
-      "barcode": "199110427",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-21592",
-      "barcode": "199110257",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-22327",
-      "barcode": "199107035",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-22492",
-      "barcode": "199109339",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-22545",
-      "barcode": "199106658",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 28.0,
@@ -32385,62 +34355,12 @@
       "totale": 48.0
     },
     {
-      "codice": "M-22990",
-      "barcode": "199110245",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-23151",
-      "barcode": "199110956",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-23282",
-      "barcode": "199109473",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
       "codice": "M-23364",
       "barcode": "199107106",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 28.0,
       "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-23439",
-      "barcode": "199110094",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-23477",
-      "barcode": "199107945",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
       "orale": 0,
       "totale": 48.0
     },
@@ -32455,48 +34375,8 @@
       "totale": 48.0
     },
     {
-      "codice": "M-23594",
-      "barcode": "199109960",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-23878",
-      "barcode": "199106552",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-23909",
-      "barcode": "199109905",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
       "codice": "M-23966",
       "barcode": "199106611",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-24081",
-      "barcode": "199107312",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 28.0,
@@ -32535,16 +34415,6 @@
       "totale": 48.0
     },
     {
-      "codice": "M-24568",
-      "barcode": "199110758",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
       "codice": "M-24579",
       "barcode": "199107370",
       "esito_scritta": "AMMESSO",
@@ -32555,48 +34425,8 @@
       "totale": 48.0
     },
     {
-      "codice": "M-24611",
-      "barcode": "199107120",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-24684",
-      "barcode": "199107293",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
       "codice": "M-24796",
       "barcode": "199110760",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-24887",
-      "barcode": "199106818",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-25148",
-      "barcode": "199107417",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 28.0,
@@ -32615,42 +34445,12 @@
       "totale": 48.0
     },
     {
-      "codice": "M-25291",
-      "barcode": "199106813",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-25399",
-      "barcode": "199110261",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
       "codice": "M-25441",
       "barcode": "199107833",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 30.0,
       "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-25470",
-      "barcode": "199107338",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
       "orale": 0,
       "totale": 48.0
     },
@@ -32671,56 +34471,6 @@
       "esito_pratica": "AMMESSO",
       "scritta": 28.0,
       "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-25786",
-      "barcode": "199107821",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-25793",
-      "barcode": "199105799",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-25833",
-      "barcode": "199106571",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-25853",
-      "barcode": "199107119",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-26015",
-      "barcode": "199107007",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
       "orale": 0,
       "totale": 48.0
     },
@@ -32775,62 +34525,12 @@
       "totale": 48.0
     },
     {
-      "codice": "M-26817",
-      "barcode": "199107233",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-26825",
-      "barcode": "199110762",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-27322",
-      "barcode": "199107018",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
       "codice": "M-27534",
       "barcode": "199109361",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 30.0,
       "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-27663",
-      "barcode": "199110420",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-28110",
-      "barcode": "199107028",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
       "orale": 0,
       "totale": 48.0
     },
@@ -32855,38 +34555,8 @@
       "totale": 48.0
     },
     {
-      "codice": "M-29212",
-      "barcode": "199107401",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-29302",
-      "barcode": "199110557",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
       "codice": "M-29401",
       "barcode": "199106556",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-29579",
-      "barcode": "199107270",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 30.0,
@@ -32905,16 +34575,6 @@
       "totale": 48.0
     },
     {
-      "codice": "M-30237",
-      "barcode": "199107029",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
       "codice": "M-30560",
       "barcode": "199109349",
       "esito_scritta": "AMMESSO",
@@ -32927,56 +34587,6 @@
     {
       "codice": "M-30693",
       "barcode": "199107236",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-30967",
-      "barcode": "199110260",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-31131",
-      "barcode": "199110441",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-32247",
-      "barcode": "199109468",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-32424",
-      "barcode": "199109276",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 48.0
-    },
-    {
-      "codice": "M-33585",
-      "barcode": "199110133",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 28.0,
@@ -35575,38 +37185,8 @@
       "totale": 47.0
     },
     {
-      "codice": "M-13679",
-      "barcode": "199109344",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
       "codice": "M-13910",
       "barcode": "199107122",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-14056",
-      "barcode": "199109358",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-14335",
-      "barcode": "199111436",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 29.0,
@@ -35625,38 +37205,8 @@
       "totale": 47.0
     },
     {
-      "codice": "M-16723",
-      "barcode": "199109476",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
       "codice": "M-17683",
       "barcode": "199110579",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-17708",
-      "barcode": "199109258",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-17898",
-      "barcode": "199109437",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 27.0,
@@ -35675,82 +37225,12 @@
       "totale": 47.0
     },
     {
-      "codice": "M-21414",
-      "barcode": "199107397",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-21489",
-      "barcode": "199109318",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-2152",
-      "barcode": "199107037",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
       "codice": "M-22429",
       "barcode": "199107412",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 29.0,
       "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-22439",
-      "barcode": "199110549",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-23374",
-      "barcode": "199109307",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-23491",
-      "barcode": "199109413",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-23514",
-      "barcode": "199107349",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 20.0,
       "orale": 0,
       "totale": 47.0
     },
@@ -35765,16 +37245,6 @@
       "totale": 47.0
     },
     {
-      "codice": "M-23876",
-      "barcode": "199109431",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
       "codice": "M-24074",
       "barcode": "199106576",
       "esito_scritta": "AMMESSO",
@@ -35785,38 +37255,8 @@
       "totale": 47.0
     },
     {
-      "codice": "M-24088",
-      "barcode": "199109201",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-24113",
-      "barcode": "199107012",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
       "codice": "M-24137",
       "barcode": "199107047",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-24361",
-      "barcode": "199110266",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 29.0,
@@ -35845,62 +37285,12 @@
       "totale": 47.0
     },
     {
-      "codice": "M-24710",
-      "barcode": "199106815",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-24800",
-      "barcode": "199107267",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-25656",
-      "barcode": "199109383",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
       "codice": "M-25960",
       "barcode": "199107389",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 29.0,
       "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-26211",
-      "barcode": "199107009",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-26302",
-      "barcode": "199111164",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 20.0,
       "orale": 0,
       "totale": 47.0
     },
@@ -35925,72 +37315,12 @@
       "totale": 47.0
     },
     {
-      "codice": "M-27799",
-      "barcode": "199109432",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-28034",
-      "barcode": "199107073",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-28321",
-      "barcode": "199107031",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-28378",
-      "barcode": "199107257",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-28534",
-      "barcode": "199107265",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
       "codice": "M-28751",
       "barcode": "199109470",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 27.0,
       "pratica": 20.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-28842",
-      "barcode": "199107230",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
       "orale": 0,
       "totale": 47.0
     },
@@ -36015,102 +37345,12 @@
       "totale": 47.0
     },
     {
-      "codice": "M-29004",
-      "barcode": "199107440",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-29013",
-      "barcode": "199109390",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-29165",
-      "barcode": "199109460",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-29202",
-      "barcode": "199109306",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-29277",
-      "barcode": "199109421",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-29369",
-      "barcode": "199107126",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-29527",
-      "barcode": "199110273",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-29658",
-      "barcode": "199110259",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
       "codice": "M-29727",
       "barcode": "199107409",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 29.0,
       "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-29745",
-      "barcode": "199110230",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 20.0,
       "orale": 0,
       "totale": 47.0
     },
@@ -36125,16 +37365,6 @@
       "totale": 47.0
     },
     {
-      "codice": "M-30195",
-      "barcode": "199110089",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
       "codice": "M-30872",
       "barcode": "199107339",
       "esito_scritta": "AMMESSO",
@@ -36145,42 +37375,12 @@
       "totale": 47.0
     },
     {
-      "codice": "M-30908",
-      "barcode": "199110992",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-31518",
-      "barcode": "199107694",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
       "codice": "M-31527",
       "barcode": "199107240",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 29.0,
       "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-31530",
-      "barcode": "199109416",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 20.0,
       "orale": 0,
       "totale": 47.0
     },
@@ -36225,68 +37425,8 @@
       "totale": 47.0
     },
     {
-      "codice": "M-32018",
-      "barcode": "199110354",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
       "codice": "M-32279",
       "barcode": "199110705",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-32395",
-      "barcode": "199110093",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-32439",
-      "barcode": "199107390",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-32707",
-      "barcode": "199110105",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-32729",
-      "barcode": "199109388",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 47.0
-    },
-    {
-      "codice": "M-33114",
-      "barcode": "199109892",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 29.0,
@@ -38515,16 +39655,6 @@
       "totale": 46.0
     },
     {
-      "codice": "A-26099",
-      "barcode": "199109688",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
       "codice": "A-28454",
       "barcode": "199109129",
       "esito_scritta": "AMMESSO",
@@ -38685,16 +39815,6 @@
       "totale": 46.0
     },
     {
-      "codice": "M-13644",
-      "barcode": "199107200",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
       "codice": "M-13687",
       "barcode": "199109133",
       "esito_scritta": "AMMESSO",
@@ -38725,26 +39845,6 @@
       "totale": 46.0
     },
     {
-      "codice": "M-13895",
-      "barcode": "199107214",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 26.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-14121",
-      "barcode": "199107667",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
       "codice": "M-16409",
       "barcode": "199107256",
       "esito_scritta": "AMMESSO",
@@ -38761,16 +39861,6 @@
       "esito_pratica": "AMMESSO",
       "scritta": 26.0,
       "pratica": 20.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-16687",
-      "barcode": "199107014",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
       "orale": 0,
       "totale": 46.0
     },
@@ -38795,26 +39885,6 @@
       "totale": 46.0
     },
     {
-      "codice": "M-17637",
-      "barcode": "199109289",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-17701",
-      "barcode": "199109352",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
       "codice": "M-18806",
       "barcode": "199109153",
       "esito_scritta": "AMMESSO",
@@ -38825,88 +39895,8 @@
       "totale": 46.0
     },
     {
-      "codice": "M-19703",
-      "barcode": "199107038",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
       "codice": "M-20122",
       "barcode": "199109304",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-21323",
-      "barcode": "199110240",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-21461",
-      "barcode": "199107693",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-21498",
-      "barcode": "199109370",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-22122",
-      "barcode": "199110282",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-22420",
-      "barcode": "199107158",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 26.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-22716",
-      "barcode": "199107340",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-22932",
-      "barcode": "199107298",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 28.0,
@@ -38935,16 +39925,6 @@
       "totale": 46.0
     },
     {
-      "codice": "M-23352",
-      "barcode": "199107348",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 26.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
       "codice": "M-23586",
       "barcode": "199109894",
       "esito_scritta": "AMMESSO",
@@ -38965,28 +39945,8 @@
       "totale": 46.0
     },
     {
-      "codice": "M-23821",
-      "barcode": "199110079",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
       "codice": "M-24196",
       "barcode": "199110120",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-24472",
-      "barcode": "199109329",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 28.0,
@@ -39005,98 +39965,8 @@
       "totale": 46.0
     },
     {
-      "codice": "M-25799",
-      "barcode": "199107243",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-25945",
-      "barcode": "199107376",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-25980",
-      "barcode": "199110585",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-26039",
-      "barcode": "199109477",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-26516",
-      "barcode": "199107143",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
       "codice": "M-26987",
       "barcode": "199107462",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-27383",
-      "barcode": "199107781",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-27460",
-      "barcode": "199109313",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-27860",
-      "barcode": "199111355",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-28083",
-      "barcode": "199107350",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 28.0,
@@ -39111,26 +39981,6 @@
       "esito_pratica": "AMMESSO",
       "scritta": 28.0,
       "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-28589",
-      "barcode": "199107297",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 26.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-28663",
-      "barcode": "199110984",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 16.0,
       "orale": 0,
       "totale": 46.0
     },
@@ -39155,72 +40005,12 @@
       "totale": 46.0
     },
     {
-      "codice": "M-28930",
-      "barcode": "199109959",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-29344",
-      "barcode": "199109961",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-29488",
-      "barcode": "199107494",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-29815",
-      "barcode": "199107258",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-29818",
-      "barcode": "199107227",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
       "codice": "M-30182",
       "barcode": "199107115",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 28.0,
       "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-30247",
-      "barcode": "199107962",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 26.0,
-      "pratica": 20.0,
       "orale": 0,
       "totale": 46.0
     },
@@ -39237,16 +40027,6 @@
     {
       "codice": "M-31242",
       "barcode": "199109479",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-31311",
-      "barcode": "199107287",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 28.0,
@@ -39275,62 +40055,12 @@
       "totale": 46.0
     },
     {
-      "codice": "M-31526",
-      "barcode": "199109408",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 30.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-31682",
-      "barcode": "199107237",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-32108",
-      "barcode": "199109323",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 26.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-32472",
-      "barcode": "199107213",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
       "codice": "M-33258",
       "barcode": "199107164",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 26.0,
       "pratica": 20.0,
-      "orale": 0,
-      "totale": 46.0
-    },
-    {
-      "codice": "M-9523",
-      "barcode": "199110988",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 18.0,
       "orale": 0,
       "totale": 46.0
     },
@@ -41085,48 +41815,8 @@
       "totale": 45.0
     },
     {
-      "codice": "M-13556",
-      "barcode": "199109967",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 45.0
-    },
-    {
       "codice": "M-13634",
       "barcode": "199107111",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 45.0
-    },
-    {
-      "codice": "M-16481",
-      "barcode": "199106793",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 45.0
-    },
-    {
-      "codice": "M-17316",
-      "barcode": "199109047",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 45.0
-    },
-    {
-      "codice": "M-19935",
-      "barcode": "199109970",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 27.0,
@@ -41141,16 +41831,6 @@
       "esito_pratica": "AMMESSO",
       "scritta": 25.0,
       "pratica": 20.0,
-      "orale": 0,
-      "totale": 45.0
-    },
-    {
-      "codice": "M-21889",
-      "barcode": "199107580",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 18.0,
       "orale": 0,
       "totale": 45.0
     },
@@ -41185,46 +41865,6 @@
       "totale": 45.0
     },
     {
-      "codice": "M-23866",
-      "barcode": "199107166",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 25.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 45.0
-    },
-    {
-      "codice": "M-23957",
-      "barcode": "199107064",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 45.0
-    },
-    {
-      "codice": "M-24385",
-      "barcode": "199106575",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 25.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 45.0
-    },
-    {
-      "codice": "M-24596",
-      "barcode": "199107835",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 45.0
-    },
-    {
       "codice": "M-25361",
       "barcode": "199106898",
       "esito_scritta": "AMMESSO",
@@ -41235,28 +41875,8 @@
       "totale": 45.0
     },
     {
-      "codice": "M-26127",
-      "barcode": "199107207",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 45.0
-    },
-    {
       "codice": "M-26525",
       "barcode": "199109836",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 45.0
-    },
-    {
-      "codice": "M-26932",
-      "barcode": "199107341",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 27.0,
@@ -41275,36 +41895,6 @@
       "totale": 45.0
     },
     {
-      "codice": "M-27570",
-      "barcode": "199109899",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 25.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 45.0
-    },
-    {
-      "codice": "M-27847",
-      "barcode": "199107305",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 45.0
-    },
-    {
-      "codice": "M-28400",
-      "barcode": "199107201",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 45.0
-    },
-    {
       "codice": "M-28415",
       "barcode": "199107692",
       "esito_scritta": "AMMESSO",
@@ -41315,42 +41905,12 @@
       "totale": 45.0
     },
     {
-      "codice": "M-28416",
-      "barcode": "199110139",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 45.0
-    },
-    {
       "codice": "M-29372",
       "barcode": "199109461",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 29.0,
       "pratica": 16.0,
-      "orale": 0,
-      "totale": 45.0
-    },
-    {
-      "codice": "M-30653",
-      "barcode": "199107426",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 45.0
-    },
-    {
-      "codice": "M-31036",
-      "barcode": "199109036",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 18.0,
       "orale": 0,
       "totale": 45.0
     },
@@ -41405,32 +41965,12 @@
       "totale": 45.0
     },
     {
-      "codice": "M-32078",
-      "barcode": "199107405",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 45.0
-    },
-    {
       "codice": "M-33155",
       "barcode": "199109900",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 27.0,
       "pratica": 18.0,
-      "orale": 0,
-      "totale": 45.0
-    },
-    {
-      "codice": "M-33610",
-      "barcode": "199107446",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 16.0,
       "orale": 0,
       "totale": 45.0
     },
@@ -42585,72 +43125,12 @@
       "totale": 44.0
     },
     {
-      "codice": "M-13540",
-      "barcode": "199106850",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 26.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 44.0
-    },
-    {
-      "codice": "M-16463",
-      "barcode": "199109359",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 24.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 44.0
-    },
-    {
-      "codice": "M-17731",
-      "barcode": "199109595",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 24.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 44.0
-    },
-    {
-      "codice": "M-22114",
-      "barcode": "199107847",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 24.0,
-      "pratica": 20.0,
-      "orale": 0,
-      "totale": 44.0
-    },
-    {
-      "codice": "M-24789",
-      "barcode": "199111437",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 44.0
-    },
-    {
       "codice": "M-26089",
       "barcode": "199110253",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 28.0,
       "pratica": 16.0,
-      "orale": 0,
-      "totale": 44.0
-    },
-    {
-      "codice": "M-26427",
-      "barcode": "199106725",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 26.0,
-      "pratica": 18.0,
       "orale": 0,
       "totale": 44.0
     },
@@ -42665,16 +43145,6 @@
       "totale": 44.0
     },
     {
-      "codice": "M-27015",
-      "barcode": "199107969",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 44.0
-    },
-    {
       "codice": "M-27584",
       "barcode": "199110960",
       "esito_scritta": "AMMESSO",
@@ -42685,28 +43155,8 @@
       "totale": 44.0
     },
     {
-      "codice": "M-28072",
-      "barcode": "199107780",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 44.0
-    },
-    {
       "codice": "M-28201",
       "barcode": "199107221",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 26.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 44.0
-    },
-    {
-      "codice": "M-28745",
-      "barcode": "199107347",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 26.0,
@@ -42745,16 +43195,6 @@
       "totale": 44.0
     },
     {
-      "codice": "M-29653",
-      "barcode": "199107574",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 44.0
-    },
-    {
       "codice": "M-29751",
       "barcode": "199107251",
       "esito_scritta": "AMMESSO",
@@ -42765,72 +43205,12 @@
       "totale": 44.0
     },
     {
-      "codice": "M-29793",
-      "barcode": "199107225",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 44.0
-    },
-    {
-      "codice": "M-30035",
-      "barcode": "199109848",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 26.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 44.0
-    },
-    {
       "codice": "M-30144",
       "barcode": "199110709",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 28.0,
       "pratica": 16.0,
-      "orale": 0,
-      "totale": 44.0
-    },
-    {
-      "codice": "M-30964",
-      "barcode": "199107368",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 44.0
-    },
-    {
-      "codice": "M-31132",
-      "barcode": "199107033",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 26.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 44.0
-    },
-    {
-      "codice": "M-31280",
-      "barcode": "199107027",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 26.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 44.0
-    },
-    {
-      "codice": "M-31543",
-      "barcode": "199110565",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 26.0,
-      "pratica": 18.0,
       "orale": 0,
       "totale": 44.0
     },
@@ -42851,16 +43231,6 @@
       "esito_pratica": "AMMESSO",
       "scritta": 26.0,
       "pratica": 18.0,
-      "orale": 0,
-      "totale": 44.0
-    },
-    {
-      "codice": "M-32276",
-      "barcode": "199107460",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 24.0,
-      "pratica": 20.0,
       "orale": 0,
       "totale": 44.0
     },
@@ -43695,16 +44065,6 @@
       "totale": 43.0
     },
     {
-      "codice": "M-13548",
-      "barcode": "199110576",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 14.0,
-      "orale": 0,
-      "totale": 43.0
-    },
-    {
       "codice": "M-13574",
       "barcode": "199107203",
       "esito_scritta": "AMMESSO",
@@ -43725,36 +44085,6 @@
       "totale": 43.0
     },
     {
-      "codice": "M-13858",
-      "barcode": "199109048",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 25.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 43.0
-    },
-    {
-      "codice": "M-14483",
-      "barcode": "199107292",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 43.0
-    },
-    {
-      "codice": "M-16570",
-      "barcode": "199110572",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 43.0
-    },
-    {
       "codice": "M-18127",
       "barcode": "199106606",
       "esito_scritta": "AMMESSO",
@@ -43765,68 +44095,8 @@
       "totale": 43.0
     },
     {
-      "codice": "M-20708",
-      "barcode": "199107385",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 14.0,
-      "orale": 0,
-      "totale": 43.0
-    },
-    {
-      "codice": "M-23243",
-      "barcode": "199107247",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 25.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 43.0
-    },
-    {
-      "codice": "M-23469",
-      "barcode": "199110234",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 25.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 43.0
-    },
-    {
       "codice": "M-23522",
       "barcode": "199107562",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 43.0
-    },
-    {
-      "codice": "M-23940",
-      "barcode": "199107232",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 29.0,
-      "pratica": 14.0,
-      "orale": 0,
-      "totale": 43.0
-    },
-    {
-      "codice": "M-24096",
-      "barcode": "199109267",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 43.0
-    },
-    {
-      "codice": "M-24187",
-      "barcode": "199107455",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 27.0,
@@ -43847,36 +44117,6 @@
     {
       "codice": "M-26483",
       "barcode": "199107103",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 25.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 43.0
-    },
-    {
-      "codice": "M-28050",
-      "barcode": "199107382",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 25.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 43.0
-    },
-    {
-      "codice": "M-29046",
-      "barcode": "199107072",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 25.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 43.0
-    },
-    {
-      "codice": "M-30209",
-      "barcode": "199107463",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 25.0,
@@ -44495,38 +44735,8 @@
       "totale": 42.0
     },
     {
-      "codice": "M-14423",
-      "barcode": "199106794",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 14.0,
-      "orale": 0,
-      "totale": 42.0
-    },
-    {
       "codice": "M-20988",
       "barcode": "199109340",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 28.0,
-      "pratica": 14.0,
-      "orale": 0,
-      "totale": 42.0
-    },
-    {
-      "codice": "M-23771",
-      "barcode": "199107442",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 24.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 42.0
-    },
-    {
-      "codice": "M-23891",
-      "barcode": "199109159",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 28.0,
@@ -44541,36 +44751,6 @@
       "esito_pratica": "AMMESSO",
       "scritta": 28.0,
       "pratica": 14.0,
-      "orale": 0,
-      "totale": 42.0
-    },
-    {
-      "codice": "M-30453",
-      "barcode": "199109404",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 26.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 42.0
-    },
-    {
-      "codice": "M-32863",
-      "barcode": "199109387",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 26.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 42.0
-    },
-    {
-      "codice": "M-33717",
-      "barcode": "199110596",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 22.0,
-      "pratica": 20.0,
       "orale": 0,
       "totale": 42.0
     },
@@ -44895,16 +45075,6 @@
       "totale": 41.0
     },
     {
-      "codice": "F-28470",
-      "barcode": "199111780",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 14.0,
-      "orale": 0,
-      "totale": 41.0
-    },
-    {
       "codice": "F-32296",
       "barcode": "199108774",
       "esito_scritta": "AMMESSO",
@@ -44955,38 +45125,8 @@
       "totale": 41.0
     },
     {
-      "codice": "M-14464",
-      "barcode": "199107404",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 14.0,
-      "orale": 0,
-      "totale": 41.0
-    },
-    {
       "codice": "M-22380",
       "barcode": "199107372",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 14.0,
-      "orale": 0,
-      "totale": 41.0
-    },
-    {
-      "codice": "M-23517",
-      "barcode": "199109287",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 14.0,
-      "orale": 0,
-      "totale": 41.0
-    },
-    {
-      "codice": "M-23582",
-      "barcode": "199107307",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 27.0,
@@ -45005,72 +45145,12 @@
       "totale": 41.0
     },
     {
-      "codice": "M-24703",
-      "barcode": "199109259",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 14.0,
-      "orale": 0,
-      "totale": 41.0
-    },
-    {
-      "codice": "M-26938",
-      "barcode": "199107121",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 27.0,
-      "pratica": 14.0,
-      "orale": 0,
-      "totale": 41.0
-    },
-    {
-      "codice": "M-26998",
-      "barcode": "199107427",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 23.0,
-      "pratica": 18.0,
-      "orale": 0,
-      "totale": 41.0
-    },
-    {
       "codice": "M-28511",
       "barcode": "199109365",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 27.0,
       "pratica": 14.0,
-      "orale": 0,
-      "totale": 41.0
-    },
-    {
-      "codice": "M-28645",
-      "barcode": "199107838",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 25.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 41.0
-    },
-    {
-      "codice": "M-31907",
-      "barcode": "199107129",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 25.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 41.0
-    },
-    {
-      "codice": "M-31914",
-      "barcode": "199107577",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 25.0,
-      "pratica": 16.0,
       "orale": 0,
       "totale": 41.0
     },
@@ -45385,42 +45465,12 @@
       "totale": 40.0
     },
     {
-      "codice": "M-26532",
-      "barcode": "199107114",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 26.0,
-      "pratica": 14.0,
-      "orale": 0,
-      "totale": 40.0
-    },
-    {
-      "codice": "M-27161",
-      "barcode": "199109889",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 24.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 40.0
-    },
-    {
       "codice": "M-28957",
       "barcode": "199107246",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 24.0,
       "pratica": 16.0,
-      "orale": 0,
-      "totale": 40.0
-    },
-    {
-      "codice": "M-31545",
-      "barcode": "199109906",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 26.0,
-      "pratica": 14.0,
       "orale": 0,
       "totale": 40.0
     },
@@ -45715,26 +45765,6 @@
       "totale": 39.0
     },
     {
-      "codice": "M-22554",
-      "barcode": "199110973",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 23.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 39.0
-    },
-    {
-      "codice": "M-33306",
-      "barcode": "199110122",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 23.0,
-      "pratica": 16.0,
-      "orale": 0,
-      "totale": 39.0
-    },
-    {
       "codice": "M-33792",
       "barcode": "199107437",
       "esito_scritta": "AMMESSO",
@@ -45965,16 +45995,6 @@
       "totale": 38.0
     },
     {
-      "codice": "M-26045",
-      "barcode": "199107826",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 24.0,
-      "pratica": 14.0,
-      "orale": 0,
-      "totale": 38.0
-    },
-    {
       "codice": "M-32470",
       "barcode": "199107829",
       "esito_scritta": "AMMESSO",
@@ -46115,16 +46135,6 @@
       "totale": 37.0
     },
     {
-      "codice": "M-27422",
-      "barcode": "199110222",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 23.0,
-      "pratica": 14.0,
-      "orale": 0,
-      "totale": 37.0
-    },
-    {
       "codice": "P-29394",
       "barcode": "199108360",
       "esito_scritta": "AMMESSO",
@@ -46157,16 +46167,6 @@
     {
       "codice": "K-32166",
       "barcode": "199111941",
-      "esito_scritta": "AMMESSO",
-      "esito_pratica": "AMMESSO",
-      "scritta": 22.0,
-      "pratica": 14.0,
-      "orale": 0,
-      "totale": 36.0
-    },
-    {
-      "codice": "M-16774",
-      "barcode": "199107334",
       "esito_scritta": "AMMESSO",
       "esito_pratica": "AMMESSO",
       "scritta": 22.0,
